@@ -37,38 +37,42 @@ I am developing my research and engineering skills through model implementation,
 
 ## Selected Projects
 
-### AI & Data Engineering
+### 1. AI-Powered English Learning System — Flagship Project
 
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [Facial Emotion Recognition](https://github.com/PeiHsiuLu/112-2-Programming-Language) | Computer vision project using the FER-2013 dataset, with a Gradio interface. | TensorFlow, Keras, Gradio |
-| [AI Course Review Generation](https://github.com/PeiHsiuLu/Education-folio) | Educational data collection, text preprocessing, and LLM-assisted course review generation. | Python, Selenium, Regex, Gemini |
-| [English Learning System](https://github.com/PeiHsiuLu/oop_teachingsystem) | Educational application incorporating spaced repetition, AI-assisted conversations, and object-oriented design. | OOAD, AI applications, Web development |
+[View repository](https://github.com/PeiHsiuLu/oop_teachingsystem) · Three-person academic team project (OOAD)
 
-### Software Engineering
+An AI-assisted English learning platform integrating vocabulary practice, spaced repetition, scenario-based conversations, personalized learning analytics, gamification, and collaborative learning.
 
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [Bitcoin Snowball DCA](https://github.com/PeiHsiuLu/Bitcoin) | Full-stack application for dollar-cost averaging calculations and cryptocurrency price analysis. | React, Node.js, MongoDB |
-| [Database Systems](https://github.com/PeiHsiuLu/Database) | Coursework and practical examples of database integration and CRUD operations. | Flask, MongoDB, SQLAlchemy, PyMongo |
-| [Tech Odyssey](https://ntnu-gac-tahrd.com/) | Contributed to frontend development and responsive design for the NTNU graduation exhibition website. | HTML, CSS, JavaScript, Flask |
+**My contributions:**
+- Vocabulary database development and training: data cleaning and LLM-assisted enrichment using Qwen2.5-3B-Instruct; the resulting dataset contains 5,460 vocabulary entries.
+- AI-powered course interaction: scenario-based English practice, conversation records, and bilingual feedback using the Gemini API.
+- Learning analytics: aggregation of learner activity and performance data to support personalized study recommendations.
 
-## Research & Engineering Roadmap
+**System design:** Flask Blueprints, service and repository layers, MongoDB, Jinja2, and object-oriented design. The team applied the Strategy Pattern to spaced repetition and the Repository Pattern to data access.
 
-Areas I intend to explore through independent, public-facing projects:
+**Tech stack:** Python · Flask · MongoDB · Jinja2 · JavaScript · Gemini API · Qwen2.5 · OOAD
 
-- **Physics simulation:** numerical methods, interactive simulation, and error analysis.
-- **Mini world models:** learning state transitions and evaluating long-horizon predictions.
-- **ML engineering:** reproducible training, automated testing, and model deployment.
-- **Research tools:** experiment tracking and scientific workflow automation.
+### 2. Facial Emotion Recognition
 
-These are planned directions rather than completed projects. Public repositories will be added as implementations become available.
+[View repository](https://github.com/PeiHsiuLu/112-2-Programming-Language)
+
+A computer vision project using the FER-2013 dataset for facial expression classification, with an interactive Gradio interface.
+
+**Tech stack:** Python · TensorFlow · Keras · Gradio
+
+### 3. AI Course Review Generation
+
+[View repository](https://github.com/PeiHsiuLu/Education-folio)
+
+An educational AI project combining data collection, text preprocessing, and LLM-assisted course review generation.
+
+**Tech stack:** Python · Selenium · Regex · Gemini API
 
 ## Education
 
 | University | Program |
 | --- | --- |
-| Chang Gung University | M.S. in Computer Science and Information Engineering (2026–Present) |
+| Chang Gung University | M.S. in Computer Science and Information Engineering (in progress, 2026–Present) |
 | National Taiwan Normal University | Undergraduate studies in Technology Application and Human Resource Development; Minor in Computer Science and Information Engineering |
 
 ## Let's Connect
@@ -76,6 +80,5 @@ These are planned directions rather than completed projects. Public repositories
 I welcome technical discussions, research exchange, and collaboration on open-source projects in artificial intelligence and software engineering.
 
 [LinkedIn](https://www.linkedin.com/in/pei-hsiu-lu/) · [GitHub repositories](https://github.com/PeiHsiuLu?tab=repositories)
-
 
 
